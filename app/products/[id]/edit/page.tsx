@@ -143,7 +143,7 @@ export default function EditProductPage() {
       <div className="mb-6">
         <Link
           href={`/products/${id}`}
-          className="text-sm font-medium text-rose-400 hover:underline"
+          className="text-sm font-medium text-amber-400 hover:underline"
         >
           ← Volver al detalle
         </Link>
@@ -172,7 +172,7 @@ export default function EditProductPage() {
               required
               value={name}
               onChange={(e) => setName(e.target.value)}
-              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
             />
           </div>
 
@@ -185,7 +185,7 @@ export default function EditProductPage() {
               required
               value={brand}
               onChange={(e) => setBrand(e.target.value)}
-              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
             />
           </div>
         </div>
@@ -202,7 +202,7 @@ export default function EditProductPage() {
               required
               value={price}
               onChange={(e) => setPrice(e.target.value)}
-              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
             />
           </div>
 
@@ -215,7 +215,7 @@ export default function EditProductPage() {
               required
               value={currency}
               onChange={(e) => setCurrency(e.target.value)}
-              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
             />
           </div>
 
@@ -230,7 +230,7 @@ export default function EditProductPage() {
               required
               value={stock}
               onChange={(e) => setStock(e.target.value)}
-              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
             />
           </div>
 
@@ -246,7 +246,7 @@ export default function EditProductPage() {
               required
               value={rating}
               onChange={(e) => setRating(e.target.value)}
-              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
             />
           </div>
         </div>
@@ -259,7 +259,7 @@ export default function EditProductPage() {
             type="url"
             value={cover}
             onChange={(e) => setCover(e.target.value)}
-            className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+            className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
           />
         </div>
 
@@ -271,7 +271,7 @@ export default function EditProductPage() {
             type="text"
             value={imagesText}
             onChange={(e) => setImagesText(e.target.value)}
-            className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+            className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
           />
         </div>
 
@@ -283,7 +283,7 @@ export default function EditProductPage() {
             rows={4}
             value={description}
             onChange={(e) => setDescription(e.target.value)}
-            className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+            className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
           />
         </div>
 
@@ -297,7 +297,7 @@ export default function EditProductPage() {
           <button
             type="submit"
             disabled={saving}
-            className="px-5 py-2.5 rounded-xl bg-rose-500 text-black font-semibold hover:bg-rose-400 disabled:opacity-50 transition-colors"
+            className="px-5 py-2.5 rounded-xl bg-amber-500 text-black font-semibold hover:bg-amber-400 disabled:opacity-50 transition-colors"
           >
             {saving ? "Guardando cambios..." : "Guardar cambios"}
           </button>

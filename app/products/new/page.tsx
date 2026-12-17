@@ -97,7 +97,7 @@ export default function NewProductPage() {
       <div className="mb-6">
         <Link
           href="/"
-          className="text-sm font-medium text-rose-500 hover:underline"
+          className="text-sm font-medium text-amber-500 hover:underline"
         >
           ← Volver al catálogo
         </Link>
@@ -117,7 +117,7 @@ export default function NewProductPage() {
         )}
 
         {successMsg && (
-          <div className="p-3 rounded-xl bg-rose-950/60 border border-rose-700 text-rose-200 text-sm">
+          <div className="p-3 rounded-xl bg-amber-950/60 border border-amber-700 text-amber-200 text-sm">
             {successMsg}
           </div>
         )}
@@ -132,8 +132,8 @@ export default function NewProductPage() {
               required
               value={name}
               onChange={(e) => setName(e.target.value)}
-              placeholder="Ejemplo: Balsamo Labial Cherry"
-              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+              placeholder="Ejemplo: Tolva para Molino..."
+              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
             />
           </div>
 
@@ -146,8 +146,8 @@ export default function NewProductPage() {
               required
               value={brand}
               onChange={(e) => setBrand(e.target.value)}
-              placeholder="Ejemplo: Sheglam"
-              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+              placeholder="Ejemplo: Maseca"
+              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
             />
           </div>
         </div>
@@ -165,7 +165,7 @@ export default function NewProductPage() {
               value={price}
               onChange={(e) => setPrice(e.target.value)}
               placeholder="79.00"
-              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
             />
           </div>
 
@@ -179,7 +179,7 @@ export default function NewProductPage() {
               value={currency}
               onChange={(e) => setCurrency(e.target.value)}
               placeholder="MXN"
-              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
             />
           </div>
 
@@ -194,7 +194,7 @@ export default function NewProductPage() {
               required
               value={stock}
               onChange={(e) => setStock(e.target.value)}
-              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
             />
           </div>
 
@@ -210,7 +210,7 @@ export default function NewProductPage() {
               required
               value={rating}
               onChange={(e) => setRating(e.target.value)}
-              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+              className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
             />
           </div>
         </div>
@@ -224,7 +224,7 @@ export default function NewProductPage() {
             value={cover}
             onChange={(e) => setCover(e.target.value)}
             placeholder="https://..."
-            className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+            className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
           />
         </div>
 
@@ -237,7 +237,7 @@ export default function NewProductPage() {
             value={imagesText}
             onChange={(e) => setImagesText(e.target.value)}
             placeholder="https://img1.jpg, https://img2.jpg"
-            className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+            className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
           />
         </div>
 
@@ -250,7 +250,7 @@ export default function NewProductPage() {
             value={description}
             onChange={(e) => setDescription(e.target.value)}
             placeholder="Describe las características del producto..."
-            className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-rose-500"
+            className="w-full rounded-xl bg-mauve-950 border border-stone-700 px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
           />
         </div>
 
@@ -264,7 +264,7 @@ export default function NewProductPage() {
           <button
             type="submit"
             disabled={submitting}
-            className="px-5 py-2.5 rounded-xl bg-rose-500 text-black font-semibold hover:bg-rose-400 disabled:opacity-50 transition-colors"
+            className="px-5 py-2.5 rounded-xl bg-amber-500 text-black font-semibold hover:bg-amber-400 disabled:opacity-50 transition-colors"
           >
             {submitting ? "Guardando..." : "Guardar producto"}
           </button>

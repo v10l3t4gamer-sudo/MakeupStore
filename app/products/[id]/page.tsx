@@ -56,7 +56,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
       <div>
         <Link
           href="/"
-          className="text-sm font-medium text-rose-500 hover:underline"
+          className="text-sm font-medium text-amber-500 hover:underline"
         >
           ← Volver al catálogo
         </Link>
@@ -87,7 +87,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
 
         <div className="flex flex-col gap-4">
           <h1
-            className={`${title()} text-2xl md:text-3xl font-bold tracking-tight text-indigo-950`}
+            className={`${title()} text-2xl md:text-3xl font-bold tracking-tight text-yellow-950`}
           >
             {product.name}
           </h1>
@@ -103,14 +103,14 @@ export default async function ProductDetailPage({ params }: PageProps) {
               </div>
             )}
 
-          <div className="text-2xl font-bold text-rose-900">
+          <div className="text-2xl font-bold text-amber-900">
             ${formattedPrice} {product.currency || "MXN"}
           </div>
 
           {product.description && (
             <Card className="border-none shadow-none bg-stone-50 p-4">
               <Card.Header className="flex flex-col items-start pb-0">
-                <Card.Description className="text-teal-800 text-sm leading-relaxed whitespace-pre-line">
+                <Card.Description className="text-yellow-800 text-sm leading-relaxed whitespace-pre-line">
                   {product.description}
                 </Card.Description>
               </Card.Header>
@@ -118,9 +118,9 @@ export default async function ProductDetailPage({ params }: PageProps) {
           )}
 
           {product.stock !== undefined && product.stock !== null && (
-            <p className="text-sm text-teal-800">
+            <p className="text-sm text-yellow-800">
               Disponibles:{" "}
-              <span className="font-semibold text-teal-950">
+              <span className="font-semibold text-yellow-950">
                 {product.stock}
               </span>{" "}
               unidades

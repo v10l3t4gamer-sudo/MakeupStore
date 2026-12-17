@@ -38,7 +38,7 @@ export default async function ProductsPage({
         </h1>
         <Link
           href="/products/new"
-          className="inline-block px-4 py-2 rounded-xl bg-purple-600 text-black font-semibold hover:bg-puple-300 transition-colors"
+          className="inline-block px-4 py-2 rounded-xl bg-yellow-600 text-black font-semibold hover:bg-yellow-300 transition-colors"
         >
           + Agregar Producto
         </Link>
@@ -50,8 +50,8 @@ export default async function ProductsPage({
           type="text"
           name="q"
           defaultValue={resolvedParams?.q || ""}
-          placeholder="Buscar por Nombre o Marca (ej. Labial, Sheglam)..."
-          className="w-full max-w-md border border-stone-700 bg-stone-900 text-white p-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-800"
+          placeholder="Buscar por Nombre o Marca (ej. Piedra para Molino, Maseca)..."
+          className="w-full max-w-md border border-stone-700 bg-stone-900 text-white p-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-yellow-800"
         />
       </form>
 
@@ -88,7 +88,7 @@ export default async function ProductsPage({
                 <h2 className="font-bold text-white text-lg mb-2 line-clamp-2">
                   {product?.name}
                 </h2>
-                <p className="text-purple-600 font-bold text-xl mb-4">
+                <p className="text-yellow-600 font-bold text-xl mb-4">
                   ${formattedPrice} {product?.currency || "MXN"}
                 </p>
               </div>
